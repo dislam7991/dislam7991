@@ -78,15 +78,16 @@ Software Engineer with experience in full-stack web development and ML/MLOps pip
 |---|---|---|
 | [Fraud Detection](https://github.com/dislam7991/fraud-detection-auto) | End-to-end ML pipeline for insurance fraud detection using MLOps principles | Python, scikit-learn, MLOps |
 | [Customer Churn Prediction](https://github.com/dislam7991/customer-churn-modeling) | Customer churn prediction pipeline for energy company | Python, XGBoost, LightGBM, SMOTE |
+| [Price Prediction - Full MLOps on AWS](https://github.com/dislam7991/diamond-price-prediction-mlops.git) | Diamond price prediction (regression modeling) full MLOps on AWS | Python, scikit-learn, AWS, Prefect, Evidently, Prometheus + Grafana |
+| [Price Prediction - Full MLOps on Azure](https://github.com/dislam7991/diamond-price-prediction-azure.git) | Diamond price prediction (regression modeling) full MLOps on Azure | Python, scikit-learn, Azure, Airflow, dbt, Evidently |
 | [materials-master-db](https://github.com/dislam7991/materials-master-db) | Streamlit app + SQLite database for materials master data management (inventory) in manufacturing | Python, Streamlit, SQLite, ETL |
-| [dtf-website](https://github.com/dislam7991/dtf-website) | 5-page marketing site for real client (CDMO manufacturer) wired to sales team | HTML, CSS, JavaScript |
 | [Aesthetica-site](https://github.com/dislam7991/Aesthetica-site) | Modern fitness coaching website with Stripe payments & Calendly scheduling | Next.js, TypeScript, Tailwind CSS, Stripe |
 
 ---
 
 ## 🤝 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-islam1)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danielislam)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dislam7991)
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer)
