@@ -1,10 +1,10 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Daniel%20Islam&fontSize=60&fontAlignY=35&desc=Software%20Engineer%20%7C%20Data%20Scientist%20%7C%20MLOps&descAlignY=55&animation=fadeIn)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Daniel%20Islam&fontSize=60&fontAlignY=35&desc=Machine%20Learning%20%7C%20MLOps%20%7C%20Data%20Science&descAlignY=55&animation=fadeIn)
 
 # Daniel Islam
 
 ## 👋 About Me
 
-Software engineer focused on full-stack applications and end-to-end machine learning systems. I build web applications and ML pipelines spanning data preparation, model serving, and monitoring. Open to software engineering, data science, and ML engineering opportunities.
+Software engineer focused on machine learning and MLOps. I build reproducible ML pipelines spanning data validation, feature engineering, experiment tracking, model evaluation, serving, and monitoring. My projects explore cloud deployment on AWS and Azure, fraud detection, and customer churn modeling. Open to ML engineering, MLOps, and data science opportunities.
 
 ## 🚀 Featured Projects
 
@@ -14,26 +14,31 @@ An end-to-end ML project demonstrating the system around a regression model: dat
 
 **Stack:** Python, scikit-learn, FastAPI, MLflow, Prefect, Docker, AWS, Evidently, Prometheus, Grafana.
 
-### [Materials Master Data Platform](https://github.com/dislam7991/materials-master-db)
+### [Diamond Price Prediction - Azure MLOps](https://github.com/dislam7991/diamond-price-prediction-azure)
 
-A manufacturing data platform that turns inventory and lab sample spreadsheets into a searchable SQLite database. Includes validated, idempotent ETL, explicit data-quality reports, and a Streamlit app for material lookup and sample documentation. The public demo uses synthetic data.
+A regression pipeline combining Airflow orchestration, validated dbt transformations on DuckDB, and MLflow model registration. Includes holdout quality gates, single and batch prediction APIs, and container deployment configuration for Azure Kubernetes Service (AKS).
 
-**Stack:** Python, Streamlit, SQLite, Google Sheets, ETL.
+**Stack:** Python, scikit-learn, Airflow, dbt, DuckDB, MLflow, FastAPI, Docker, Azure AKS.
 
-### [Aesthetica Fitness Coaching](https://github.com/dislam7991/Aesthetica-site)
+### [Insurance Fraud Detection](https://github.com/dislam7991/fraud-detection-auto)
 
-A responsive fitness coaching website with Stripe-hosted payment links, Calendly booking, and consultation lead capture. Includes reduced-motion support and deployment configurations for Vercel and Netlify.
+A reproducible insurance claims classification pipeline with DVC stage caching, MLflow experiment tracking, and a Dockerized FastAPI prediction service. Handles class imbalance with balanced weights, tunes decision thresholds on validation data, and generates an Evidently baseline report comparing train and test distributions.
 
-**Stack:** Next.js, React, TypeScript, Tailwind CSS, Stripe, Calendly.
+**Stack:** Python, scikit-learn, pandas, DVC, MLflow, FastAPI, Docker, Evidently.
+
+### [Customer Churn Modeling](https://github.com/dislam7991/customer-churn-modeling)
+
+An ML case study predicting churn for a fictional energy provider. Combines customer and price-history features with classifier comparison, class-imbalance handling, and calibrated probabilities. The tuned pipeline selects retention-offer thresholds using out-of-fold training predictions and evaluates model performance and estimated discount economics on a held-out set.
+
+**Stack:** Python, scikit-learn, pandas, XGBoost, LightGBM.
 
 <details>
 <summary>More projects</summary>
 
 | Project | Focus | Stack |
 | --- | --- | --- |
-| [Insurance Fraud Detection](https://github.com/dislam7991/fraud-detection-auto) | End-to-end insurance fraud detection pipeline using MLOps principles. | Python, scikit-learn, MLOps |
-| [Customer Churn Prediction](https://github.com/dislam7991/customer-churn-modeling) | Customer churn prediction pipeline for an energy company. | Python, XGBoost, LightGBM, SMOTE |
-| [Diamond Price Prediction - Azure MLOps](https://github.com/dislam7991/diamond-price-prediction-azure) | Diamond price regression project using an Azure-based MLOps stack. | Python, scikit-learn, Azure, Airflow, dbt, Evidently |
+| [Materials Master Data Platform](https://github.com/dislam7991/materials-master-db) | Manufacturing inventory and lab sample lookup with validated ETL and data-quality reports; public demo uses synthetic data. | Python, Streamlit, SQLite, Google Sheets |
+| [Aesthetica Fitness Coaching](https://github.com/dislam7991/Aesthetica-site) | Responsive coaching website with Stripe-hosted payment links and Calendly booking. | Next.js, TypeScript, Tailwind CSS, Stripe |
 
 </details>
 
@@ -41,14 +46,14 @@ A responsive fitness coaching website with Stripe-hosted payment links, Calendly
 
 | Area | Technologies |
 | --- | --- |
-| Languages & web | Python, TypeScript, JavaScript, React, Next.js, Tailwind CSS, FastAPI |
-| ML & data | scikit-learn, pandas, NumPy, SQL / SQLite, Streamlit |
-| MLOps & orchestration | DVC, MLflow, Prefect, Apache Airflow, Evidently |
-| Cloud & operations | AWS, Azure, Docker, Kubernetes, GitHub Actions, Prometheus, Grafana |
+| ML & modeling | Python, scikit-learn, XGBoost, LightGBM, pandas, NumPy |
+| Data & pipelines | SQL, DuckDB, dbt, Pandera, DVC |
+| MLOps & serving | MLflow, Prefect, Apache Airflow, FastAPI, Evidently |
+| Cloud & operations | AWS, Azure AKS, Docker, Kubernetes, Terraform, GitHub Actions, Prometheus, Grafana |
 
 ## 🤝 Connect
 
-Connect with me on [LinkedIn](https://www.linkedin.com/in/danielislam) to discuss engineering opportunities or collaborations.
+Connect with me on [LinkedIn](https://www.linkedin.com/in/danielislam) to discuss ML engineering, MLOps, and data science opportunities or collaborations.
 
 ## 📊 GitHub Stats
 
