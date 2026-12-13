@@ -2,7 +2,7 @@
 
 # Daniel Islam
 
-## 👋 About Me
+## About Me
 
 Software engineer focused on machine learning and MLOps. I build reproducible ML pipelines spanning data validation, feature engineering, experiment tracking, model evaluation, serving, and monitoring. My projects explore cloud deployment on AWS and Azure, fraud detection, and customer churn modeling. Open to ML engineering, MLOps, and data science opportunities.
 
